@@ -1,0 +1,8 @@
+transformers>=4.30.0
+datasets
+sentencepiece
+sacrebleu
+torch
+accelerate
+evaluate
+tqdm
